@@ -1,0 +1,281 @@
+Material ID,Material Name,Category,Vendor ID,Vendor Name,Country,Unit of Measure,Status,Last Updated Date,Data Owner
+MAT-10034,Industrial Ethernet Switch,Electronics,V-1003,St. Lawrence Industrial Supply,CA,PALLET,Active,2026-03-23,Marc Bouchard
+MAT-10109,Silicone Sealant Clear,Chemicals,V-1007,Prairie Precision Parts,US,,Active,2024-10-06,Liam MacDonald
+MAT-10241,Stainless Steel Coil 304,Raw Materials,V-1005,Boreal Chemical Solutions,CA,EA,Inactive,2026-01-02,Marc Bouchard
+MAT-10260,24V DC Power Supply,Electronics,V-1001,Maple Leaf Metals INC,CN,BOX,Inactive,2026-03-03,Liam MacDonald
+MAT-10155,Terminal Block 10-Pos,Electronics,V-1012,Alberta Industrial Coatings,ZZ,PALLET,Active,2025-04-11,Sarah Tremblay
+MAT-10010,industrial ethernet switch,Electronics,V-1011,Quebec Polymer Corp.,canada,,Active,2024-09-04,
+MAT-10147,Terminal  Block  10-Pos,Electronics,V-1002,Great Lakes Packaging Ltd.,CA,EA,Active,2026-06-12,Priya Patel
+MAT-10204,Industrial Degreaser,Chemicals,V-1008,Nordic Automation Canada,MX,EA,Inactive,2025-06-04,
+MAT-10145,Silicone Sealant Clear,Chemicals,V-1006,Atlantic Fasteners Co.,MX,BOX,Active,2021-10-13,Liam MacDonald
+MAT-10156,Stainless  Lock  Nut  M8,Fasteners,V-1001,Maple Leaf Metals Inc.,CA,,Active,2024-08-26,Priya Patel
+MAT-10222,Polypropylene Resin Pellets,Raw Materials,V-1004,Pacific Coast Electronics,US,PALLET,Active ,2026-04-23,Marc Bouchard
+MAT-10093,Heavy-Duty Pallet Wrap,Packaging,V-1007,Prairie Precision Parts,CA,ea,Inactive,2025-05-08,Liam MacDonald
+MAT-10223,Carbide Cutting Insert,MRO Supplies,V-1002,Great Lakes Packaging Ltd.,CA,KG,Inactive,2025-06-04,Priya Patel
+MAT-10210,Self-Tapping Sheet Screw,Fasteners,V-1005,Boreal Chemical Solutions,US,BOX,Obsolete,2026-01-18,Emily Roy
+MAT-10043,HDPE Industrial Grade,Raw Materials,V-1005,Boreal Chemical Solutions,CA,KG,Active,2025-04-11,Liam MacDonald
+MAT-10211,Socket Head Cap Screw,Fasteners,V-1012,ALBERTA INDUSTRIAL COATINGS,CA,L,active,2026-05-15,Emily Roy
+MAT-10067,Cold-Rolled Steel Sheet,Raw Materials,V-1012,Alberta Industrial Coatings,CA,M,Active,2025-07-14,Priya Patel
+MAT-10091,,MRO Supplies,V-1012,Alberta Industrial Coatings,US,PALLET,Active,2025-12-03,Liam MacDonald
+MAT-10120,24V DC Power Supply,Electronics,V-1006,Atlantic Fasteners Co.,CA,EA,Active,2021-08-29,Emily Roy
+MAT-10143,corrugated shipping box 24x18,Packaging,V-1010,Ontario Steel & Alloy,CA,KG,Active,2026-01-02,Priya Patel
+MAT-10250,STAINLESS LOCK NUT M8,Fasteners,V-1003,St. Lawrence Industrial Supply,CA,L,Active,2025-08-19,Sarah Tremblay
+MAT-10011,CARBIDE CUTTING INSERT,MRO Supplies,V-1008,Nordic Automation Canada,CA,KG,Inactive,2026-02-11,David Chen
+MAT-10207,Cold-Rolled Steel Sheet,Raw Materials,V-1003,St. Lawrence Industrial Supply,CA,PALLET,Inactive,2025-03-18,Marc Bouchard
+MAT-10239,Corrosion Inhibitor Fluid,Chemicals,V-1004,Pacific Coast Electronics,CA,BOX,Active,2026-03-22,Liam MacDonald
+MAT-10047,Pneumatic Air Filter,MRO Supplies,V-1005,Boreal Chemical Solutions,US,L,Inactive,2026-02-14,Emily Roy
+MAT-10078,Isopropyl Alcohol 99%,Chemicals,V-1011,Quebec Polymer Corp.,CA,BOX,Active,2024-12-14,Liam MacDonald
+MAT-10069,Synthetic Gear Oil ISO 220,MRO Supplies,V-1006,atlantic fasteners co.,CA,m,Inactive,2023-02-18,Marc Bouchard
+MAT-10076,Deep Groove Ball Bearing,MRO Supplies,V-1010,Ontario Steel & Alloy,CA, L ,Active,2026-05-10,David Chen
+MAT-10217,Thermal Shipping Labels,Packaging,V-1010,Ontario Steel & Alloy,DE,KG,Pending Review,2025-05-25,David Chen
+MAT-10098,SILICONE SEALANT CLEAR,Chemicals,V-1011,Quebec Polymer Corp.,CA,BOX,Active ,2021-10-02,Priya Patel
+MAT-10046,PLC Control Module,Electronics,V-1011,Quebec Polymer Corp.,ZZ,M,Pending Review,2026-06-23,Priya Patel
+MAT-10112,Cold-Rolled Steel Sheet,Raw Materials,V-1009,Maritime Logistics & Supply,99,kg,Active,2022-11-03,Marc Bouchard
+MAT-10061,Aluminum Extrusion 6061,Raw Materials,V-1005,Boreal Chemical Solutions,CA,PALLET,Active,2021-05-11,David Chen
+MAT-10218,Polypropylene Resin Pellets,Raw Materials,V-1011,Quebec Polymer Corp.,CA, BOX ,Active,2024-01-07,
+MAT-10144,HDPE Industrial Grade,Raw Materials,V-1008,Nordic Automation Canada,CA,M,Active,2026-08-09,Liam MacDonald
+MAT-10031,HDPE Industrial Grade,Raw Materials,V-1009,Maritime Logistics & Supply,,L,Active,2021-03-24,Sarah Tremblay
+MAT-10023,Socket Head Cap Screw,Fasteners,V-1010,Ontario Steel & Alloy,CA,EA,Active,2025-05-13,Emily Roy
+MAT-10025,Aluminum Extrusion 6061,Raw Materials,V-1011,Quebec Polymer Corp.,CDN,KG,Active,2023-09-01,Marc Bouchard
+MAT-10128,Hydraulic  Hose  Assembly,MRO Supplies,V-1010,Ontario Steel & Alloy,CA,M,Active ,2025-07-29,Emily Roy
+MAT-10177,Synthetic Gear Oil ISO 220,MRO Supplies,V-1004,Pacific Coast Electronics,CA,m,Active,2024-12-05,Sarah Tremblay
+MAT-10080,Biodegradable Packing Peanuts,Packaging,V-1001,Maple Leaf Metals Inc.,CA,L,Active,2023-11-23,Sarah Tremblay
+MAT-10163,INDUSTRIAL V-BELT,MRO Supplies,V-1012,Alberta Industrial Coatings,US,L,Active,2024-09-15,Liam MacDonald
+MAT-10238,INDUSTRIAL DEGREASER,Chemicals,V-1002,Great Lakes Packaging Ltd.,CA,KG,Active,2026-07-12,David Chen
+MAT-10121,Synthetic Gear Oil ISO 220,MRO Supplies,V-1005,Boreal Chemical Solutions,CA,M,Active ,2026-07-10,David Chen
+MAT-10197,Cold-Rolled Steel Sheet,Raw Materials,V-1012,Alberta Industrial Coatings,CA,M,Active,2025-10-29,Emily Roy
+MAT-10246,Polypropylene Resin Pellets,Raw Materials,V-1006,Atlantic Fasteners Co.,CA,L,Active,2025-04-02,David Chen
+MAT-10169,Heavy-Duty Pallet Wrap,Packaging,V-1002,Great Lakes Packaging Ltd.,CA,KG,Active,2026-07-25,Sarah Tremblay
+MAT-10007,Threaded Rod M12x1m,Fasteners,V-1002,Great Lakes Packaging Ltd.,,BOX,Inactive,2025-06-14,Sarah Tremblay
+MAT-10240,HDPE Industrial Grade,Raw Materials,V-1012,Alberta Industrial Coatings,CA,EA,Active,2026-01-24,Marc Bouchard
+MAT-10074,Variable Frequency Drive,Electronics,V-1011,Quebec Polymer Corp.,CA,BOX,Active,2021-05-07,David Chen
+MAT-10085,Flat Washer 1/2 in,Fasteners,V-1012,Alberta Industrial Coatings,CA,KG,Inactive,2023-07-27,Sarah Tremblay
+MAT-10057,Epoxy Primer Coating,Chemicals,V-1011,Quebec Polymer Corp.,CA,M,Obsolete,2025-08-23,Sarah Tremblay
+MAT-10026,24V DC Power Supply,Electronics,V-1003,St. Lawrence Industrial Supply,US,PALLET,Active,2022-05-26,Sarah Tremblay
+MAT-10098,Silicone Sealant Clear,Chemicals,V-1011,Quebec Polymer Corp.,CA,BOX,Active ,2021-10-02,Priya Patel
+MAT-10148,24v dc power supply,Electronics,V-1007,PRAIRIE PRECISION PARTS,US,M,Active,2025-06-11,Marc Bouchard
+MAT-10020,PLC Control Module,Electronics,V-1003,St. Lawrence Industrial Supply,US,L,Inactive,2026-05-17,Emily Roy
+MAT-10087,HDPE Industrial Grade,Raw Materials,V-1007,Prairie Precision Parts,CA,BOX,Pending Review,2022-08-25,Priya Patel
+MAT-10138,PLC Control Module,Electronics,V-1008,Nordic Automation Canada,US,M,Active,2026-10-08,Emily Roy
+MAT-10185,Isopropyl Alcohol 99%,Chemicals,V-1003,St. Lawrence Industrial Supply,CA,kg,Inactive,2025-10-11,Sarah Tremblay
+MAT-10006,Industrial Degreaser,Chemicals,V-1006,Atlantic Fasteners Co.,CA,KG,Active,2021-04-07,Sarah Tremblay
+MAT-10125,24V DC Power Supply,Electronics,V-1002,Great Lakes Packaging Ltd.,DE,BOX,Active,2023-12-15,Priya Patel
+MAT-10235,Sodium Hydroxide Solution,Chemicals,,,CA,EA,Active,2026-02-12,Marc Bouchard
+MAT-10195,Synthetic Gear Oil ISO 220,MRO Supplies,V-1003,St. Lawrence Industrial Supply,CA,Box,Active,2021-04-04,Priya Patel
+MAT-10173,Socket Head Cap Screw,Fasteners,V-1003,St. Lawrence Industrial Supply,CA,EA,Pending Review,2025-08-05,
+MAT-10016,Cold-Rolled Steel Sheet,Raw Materials,V-1008,Nordic Automation Canada,CA,BOX,Pending Review,2022-03-13,Marc Bouchard
+MAT-10011,Carbide Cutting Insert,MRO Supplies,V-1008,Nordic Automation Canada,CA,KG,Inactive,2026-02-11,David Chen
+MAT-10158,Biodegradable Packing Peanuts,Packaging,V-1002,Great Lakes Packaging Ltd.,MX,PALLET,Inactive,2025-12-04,
+MAT-10038,Biodegradable Packing Peanuts,Packaging,V-1001,Maple Leaf Metals Inc.,99,KG,Active,2026-01-18,Priya Patel
+MAT-10017,Self-Tapping Sheet Screw,Fasteners,V-1001,Maple Leaf Metals Inc.,CA,BOX,Active,2024-11-15,Priya Patel
+MAT-10213,Socket Head Cap Screw,Fasteners,V-1012,Alberta Industrial Coatings,CA,M,Active,2026-06-02,Priya Patel
+MAT-10248,  Silicone Sealant Clear ,Chemicals,V-1006,Atlantic Fasteners Co.,US,L,Active,2024-08-18,David Chen
+MAT-10068,Variable Frequency Drive,Electronics,V-1008,Nordic Automation Canada,CA,KG,INACTIVE,2023-05-31,Sarah Tremblay
+MAT-10129,PROXIMITY SENSOR M12,Electronics,V-1001,Maple Leaf Metals Inc.,CA,M,Active,2025-08-10,David Chen
+MAT-10127,Self-Tapping Sheet Screw,Fasteners,V-1008,Nordic Automation Canada,CA,,Active,2026-01-08,Marc Bouchard
+MAT-10140,Epoxy Primer Coating,Chemicals,V-1006,Atlantic Fasteners Co.,CA,M,Active,2025-11-14,Marc Bouchard
+MAT-10194,Industrial Ethernet Switch,Electronics,,,CA,M,Active,2022-03-03,Emily Roy
+MAT-10194,Industrial Ethernet Switch,Electronics,,,CA,M,Active,2022-02-13,Emily Roy
+MAT-10196,PLC Control Module,Electronics,V-1004,PACIFIC COAST ELECTRONICS,CA,KG,Active,2023-10-31,Liam MacDonald
+MAT-10019,Corrugated Shipping Box 24x18,Packaging,V-1005,Boreal Chemical Solutions,CA,EA,Obsolete,2025-03-13,Emily Roy
+MAT-10115,Industrial V-Belt,MRO Supplies,V-1011,Quebec Polymer Corp.,canada,M,Active,2025-03-11,David Chen
+MAT-10209,Corrugated Shipping Box 24x18,Packaging,V-1007,Prairie Precision Parts,CA,BOX,Obsolete,2025-07-29,David Chen
+MAT-10083,Sodium Hydroxide Solution,Chemicals,V-1001,Maple Leaf Metals Inc.,CA, BOX ,Active,2023-05-30,Sarah Tremblay
+MAT-10201,Proximity Sensor M12,Electronics,V-1007,Prairie Precision Parts,CA,M,Inactive,2026-09-25,Liam MacDonald
+MAT-10102,Corrugated Shipping Box 24x18,Packaging,V-1008,Nordic Automation Canada,CA,KG,Active,2025-11-26,Marc Bouchard
+MAT-10176,Stainless Steel Coil 304,Raw Materials,V-1002,Great Lakes Packaging Ltd.,CA,BOX,Obsolete,2025-09-15,Emily Roy
+MAT-10056,Corrosion Inhibitor Fluid,Chemicals,V-1002,Great Lakes Packaging Ltd.,US,EA,Active,2023-01-25,Emily Roy
+MAT-10110,Isopropyl Alcohol 99%,Chemicals,V-1005,Boreal Chemical Solutions,CA,PALLET,Active,2025-10-20,Priya Patel
+MAT-10214,Pneumatic Air Filter,MRO Supplies,V-1009,Maritime Logistics & Supply,US,KG,Inactive,2025-04-28,David Chen
+MAT-10039,Cold-Rolled Steel Sheet,Raw Materials,V-1007,Prairie Precision Parts,CA,BOX,Active,2021-11-02,Marc Bouchard
+MAT-10165,Variable Frequency Drive,Electronics,V-1012,Alberta Industrial Coatings,CA,EA,Active,2024-11-21,
+MAT-10094,Pneumatic Air Filter,MRO Supplies,V-1009,Maritime Logistics & Supply,CA,pallet,Active,2024-12-05,Liam MacDonald
+MAT-10058,Industrial Degreaser,Chemicals,V-1010,Ontario Steel & Alloy,US,KG,Obsolete,2026-11-01,David Chen
+MAT-10256,Threaded Rod M12x1m,Fasteners,V-1009,MARITIME LOGISTICS & SUPPLY,US,M,Active,2021-10-07,Priya Patel
+MAT-10141,Sodium Hydroxide Solution,Chemicals,V-1002,Great Lakes Packaging Ltd.,CA,L,Active,2025-01-04,Priya Patel
+MAT-10181,Stainless Lock Nut M8,Fasteners,V-1010,Ontario Steel & Alloy,CA,PALLET,Obsolete,2023-03-06,Marc Bouchard
+MAT-10032,Hydraulic Hose Assembly,MRO Supplies,,,CA,PALLET,Active ,2024-12-15,Priya Patel
+MAT-10259,Socket Head Cap Screw,Fasteners,V-1006,atlantic fasteners co.,CA, PALLET ,Active,2025-12-16,Sarah Tremblay
+MAT-10079,Flat Washer 1/2 in,Fasteners,V-1004,Pacific Coast Electronics,CA,L,Pending Review,2026-11-03,Liam MacDonald
+MAT-10193,24V DC Power Supply,Electronics,V-1006,Atlantic Fasteners Co.,MX,KG,Inactive,2026-04-08,Liam MacDonald
+MAT-10126,Threaded Rod M12x1m,Fasteners,V-1001,Maple Leaf Metals Inc.,CA,M,Active,2026-04-14,Sarah Tremblay
+MAT-10243,Epoxy Primer Coating,Chemicals,V-1008,Nordic Automation Canada,CA,KG,Obsolete,2026-08-04,Emily Roy
+MAT-10116,Cold-Rolled Steel Sheet,Raw Materials,V-1010,Ontario Steel & Alloy,CA,BOX,Active,2025-03-08,
+MAT-10159,Threaded Rod M12x1m,Fasteners,V-1007,Prairie Precision Parts,CA,Kg,ACTIVE,2025-04-04,Sarah Tremblay
+MAT-10113,Socket  Head  Cap  Screw,Fasteners,V-1012,Alberta Industrial Coatings,CA,L,Inactive,2026-02-13,
+MAT-10182,Wood Pallet 48x40,Packaging,V-1010,Ontario Steel & Alloy,CA,EA,Pending Review,2024-10-12,Priya Patel
+MAT-10114,Threaded  Rod  M12x1m,Fasteners,V-1007,Prairie Precision Parts,CAN,M,Active,2025-07-22,David Chen
+MAT-10166,Cold-Rolled Steel Sheet,Raw Materials,V-1002,Great Lakes Packaging Ltd.,CA, PALLET ,Active,2022-11-11,
+MAT-10070,Industrial Degreaser,Chemicals,V-1012,Alberta Industrial Coatings,CA,L,Active,2022-10-28,Liam MacDonald
+MAT-10118,Flat Washer 1/2 in,Fasteners,V-1009,Maritime Logistics & Supply,CA,M,Active,2025-01-05,Marc Bouchard
+MAT-10003,PLC Control Module,Electronics,V-1009,Maritime Logistics & Supply,CA,Pallet,Active,2026-02-12,Liam MacDonald
+MAT-10105,Socket Head Cap Screw,Fasteners,V-1012,Alberta Industrial Coatings,CA,KG,Inactive,2026-01-27,Emily Roy
+MAT-10077,Isopropyl Alcohol 99%,Chemicals,V-1011,Quebec Polymer Corp.,CA,BOX,Active,2025-01-01,Liam MacDonald
+MAT-10117,Sodium Hydroxide Solution,Chemicals,V-1011,quebec polymer corp.,US,KG,Active,2023-12-04,Liam MacDonald
+MAT-10149,Copper Busbar 10mm,Raw Materials,V-1004,Pacific Coast Electronics,CN,KG,Obsolete,2025-04-07,Sarah Tremblay
+MAT-10153,Sodium Hydroxide Solution,Chemicals,V-1004,Pacific Coast Electronics,US,L,Active,2026-09-21,Liam MacDonald
+MAT-10097,Biodegradable Packing Peanuts,Packaging,V-1010,ontario steel & alloy,,KG,Inactive,2025-12-10,David Chen
+MAT-10171,Industrial Degreaser,Chemicals,V-1001,Maple Leaf Metals Inc.,CA,BOX,Active ,2021-12-30,
+MAT-10225,,Raw Materials,V-1011,Quebec Polymer Corp.,CA,L,Obsolete ,2024-01-09,Liam MacDonald
+MAT-10184,FLAT WASHER 1/2 IN,Fasteners,V-1006,Atlantic Fasteners Co.,CA, M ,Active,2023-06-24,Liam MacDonald
+MAT-10228,Corrosion Inhibitor Fluid,Chemicals,V-1007,Prairie Precision Parts,CA,M,Obsolete,2022-10-26,Sarah Tremblay
+MAT-10119,Biodegradable Packing Peanuts,Packaging,V-1004,Pacific Coast Electronics,CA,EA,Pending Review,2024-10-03,Marc Bouchard
+MAT-10075,Biodegradable Packing Peanuts,Packaging,V-1006,Atlantic Fasteners Co.,DE,M,Active,2026-03-05,Sarah Tremblay
+MAT-10230,Biodegradable Packing Peanuts,Packaging,V-1010,Ontario Steel & Alloy,US,EA,Active,2025-06-04,Emily Roy
+MAT-10030,Variable Frequency Drive,Electronics,V-1010,Ontario Steel & Alloy,CA,EA,Active,2023-08-04,
+MAT-10247,,Chemicals,V-1004,Pacific Coast Electronics,US,PALLET,Active,2025-09-16,David Chen
+MAT-10220,Industrial Ethernet Switch,Electronics,V-1002,Great Lakes Packaging Ltd.,CA ,Pallet,Inactive,2024-04-14,Sarah Tremblay
+MAT-10249,Deep Groove Ball Bearing,MRO Supplies,V-1007,Prairie Precision Parts,CA,PALLET,Pending Review,2024-03-25,Emily Roy
+MAT-10180,Hex Bolt M10x40 Zinc,Fasteners,V-1009,Maritime Logistics & Supply,CA,Box,Inactive ,2026-03-28,Liam MacDonald
+MAT-10133,Biodegradable Packing Peanuts,Packaging,V-1006,Atlantic Fasteners Co.,CA,PALLET,Active,2025-08-12,Priya Patel
+MAT-10160,Synthetic Gear Oil ISO 220,MRO Supplies,V-1002,Great Lakes Packaging Ltd.,CA,EA,Active,2026-09-12,Priya Patel
+MAT-10186,Variable Frequency Drive,Electronics,,,CA,KG,Inactive,2026-10-29,Emily Roy
+MAT-10066,Threaded Rod M12x1m,Fasteners,V-1009,Maritime Logistics & Supply,CA,,Inactive,2025-01-01,Priya Patel
+MAT-10168,Isopropyl Alcohol 99%,Chemicals,V-1007,Prairie Precision Parts,US,L,ACTIVE,2025-06-18,Marc Bouchard
+MAT-10086,Biodegradable Packing Peanuts,Packaging,V-1006,Atlantic Fasteners Co.,MX,EA,Obsolete,2024-11-05,Priya Patel
+MAT-10183,Threaded Rod M12x1m,Fasteners,,,CA,L,active,2023-09-01,Priya Patel
+MAT-10013,Heavy-Duty Pallet Wrap,Packaging,V-1007,Prairie Precision Parts,CA,KG,Obsolete,2024-12-16,
+MAT-10036,Epoxy Primer Coating,Chemicals,V-1012,Alberta Industrial Coatings,CA,PALLET,Active,2024-10-04,Priya Patel
+MAT-10029,Terminal Block 10-Pos,Electronics,V-1009,Maritime Logistics & Supply,US,BOX,Inactive,2025-11-12,Liam MacDonald
+MAT-10069,Synthetic Gear Oil ISO 220,MRO Supplies,V-1006,atlantic fasteners co.,CA,m,Inactive,2023-02-18,Marc Bouchard
+MAT-10120,24V DC Power Supply,Electronics,V-1006,Atlantic Fasteners Co.,CA,EA,Active,2021-09-08,Emily Roy
+MAT-10052,Carbide Cutting Insert,MRO Supplies,V-1009,Maritime Logistics & Supply,CA,M,Pending Review,2025-05-03,Emily Roy
+MAT-10096,  Biodegradable Packing Peanuts ,Packaging,V-1012,Alberta Industrial Coatings,CA,L,Pending Review,2023-01-29,Marc Bouchard
+MAT-10178,Polypropylene Resin Pellets,Raw Materials,V-1007,Prairie Precision Parts,CA,PALLET,Active,2025-08-01,Liam MacDonald
+MAT-10198,Stainless Steel Coil 304,Raw Materials,V-1012,Alberta Industrial Coatings,CA,L,Active,2022-02-11,Marc Bouchard
+MAT-10042,Corrosion Inhibitor Fluid,Chemicals,V-1008,Nordic Automation Canada,CA,pallet,Active,2025-04-05,Marc Bouchard
+MAT-10232,Steel Strapping 3/4 in,Packaging,V-1010,Ontario Steel & Alloy,CA,box,Inactive,2023-11-13,Priya Patel
+MAT-10187,Flat Washer 1/2 in,Fasteners,,,CA,PALLET,Active,2026-04-24,Liam MacDonald
+MAT-10137,Industrial V-Belt,MRO Supplies,V-1008,Nordic Automation Canada,US,BOX,Active,2021-02-20,David Chen
+MAT-10027,Industrial Degreaser,Chemicals,V-1003,St. Lawrence Industrial Supply,US,M,Active,2026-11-08,Emily Roy
+MAT-10021,  HEAVY-DUTY PALLET WRAP ,Packaging,V-1001,Maple Leaf Metals Inc.,CA,M,Active,2026-09-22,Priya Patel
+MAT-10142,Epoxy Primer Coating,Chemicals,V-1008,Nordic Automation Canada,CA,KG,Active,2024-08-24,Priya Patel
+MAT-10178,Polypropylene Resin Pellets,Raw Materials,V-1007,Prairie Precision Parts,CA,PALLET,Active,2025-08-01,Liam MacDonald
+MAT-10001,Hex Bolt M10x40 Zinc,Fasteners,V-1001,Maple Leaf Metals Inc.,US,,active,2026-05-24,Emily Roy
+MAT-10245,24V DC Power Supply,Electronics,V-1010,ONTARIO STEEL & ALLOY,CA,BOX,Inactive,2026-01-05,Sarah Tremblay
+MAT-10101,Threaded Rod M12x1m,Fasteners,V-1011,Quebec Polymer Corp.,CDN,M,Active,2026-09-03,Marc Bouchard
+MAT-10221,EPOXY PRIMER COATING,Chemicals,V-1003,St. Lawrence Industrial Supply,US,box,Active,2025-05-02,Emily Roy
+MAT-10216,Stainless Steel Coil 304,Raw Materials,V-1003,St. Lawrence Industrial Supply,CA,BOX,Active,2025-02-04,Emily Roy
+MAT-10099,SILICONE SEALANT CLEAR,Chemicals,V-1010,Ontario Steel & Alloy,CA,EA,Active,2025-06-13,Marc Bouchard
+MAT-10037,Synthetic Gear Oil ISO 220,MRO Supplies,V-1005,Boreal Chemical Solutions,CA,PALLET,Active,2024-01-03,Emily Roy
+MAT-10062,Hex Bolt M10x40 Zinc,Fasteners,V-1001,Maple Leaf Metals Inc.,CN,M,Active,2023-06-28,Sarah Tremblay
+MAT-10151,Hydraulic Hose Assembly,MRO Supplies,V-1007,Prairie Precision Parts,US,KG,Active,2024-09-09,Marc Bouchard
+MAT-10200,Synthetic Gear Oil ISO 220,MRO Supplies,V-1011,Quebec Polymer Corp.,CA,PALLET,ACTIVE,2024-08-16,Sarah Tremblay
+MAT-10224,Sodium Hydroxide Solution,Chemicals,V-1006,Atlantic Fasteners Co.,US,M,Active,2026-09-13,Liam MacDonald
+MAT-10205,Copper Busbar 10mm,Raw Materials,V-1012,Alberta Industrial Coatings,CA,EA,Active,2024-01-30,Sarah Tremblay
+MAT-10012,Cold-Rolled Steel Sheet,Raw Materials,V-1007,Prairie Precision Parts,US,EA,Active ,2023-07-08,Liam MacDonald
+MAT-10251,SELF-TAPPING SHEET SCREW,Fasteners,V-1009,maritime logistics & supply,CN,M,Active,2024-11-10,Emily Roy
+MAT-10242,PLC Control Module,Electronics,V-1005,Boreal Chemical Solutions,CA,PALLET,Inactive,2026-06-19,Liam MacDonald
+MAT-10028,Heavy-Duty Pallet Wrap,Packaging,V-1007,prairie precision parts,CA, PALLET ,Active,2025-06-04,Marc Bouchard
+MAT-10151,HYDRAULIC HOSE ASSEMBLY,MRO Supplies,V-1007,Prairie Precision Parts,US,KG,Active,2024-09-09,Marc Bouchard
+MAT-10005,Polypropylene Resin Pellets,Raw Materials,V-1007,Prairie Precision Parts,CA,KG,Obsolete,2026-07-06,Priya Patel
+MAT-10123,,Fasteners,V-1008,Nordic Automation Canada,US1, BOX ,Pending Review,2025-12-19,Sarah Tremblay
+MAT-10033,Corrugated Shipping Box 24x18,Packaging,V-1012,Alberta Industrial Coatings,US,PALLET,Active,2024-03-05,Sarah Tremblay
+MAT-10174,hydraulic hose assembly,MRO Supplies,V-1011,Quebec Polymer Corp.,MX,Ea,Inactive,2026-07-17,Priya Patel
+MAT-10163,Industrial V-Belt,MRO Supplies,V-1012,Alberta Industrial Coatings,US,L,Active,2024-09-15,Liam MacDonald
+MAT-10179,Cold-Rolled Steel Sheet,Raw Materials,V-1011,Quebec Polymer Corp.,CA,BOX,Active,2025-02-18,Marc Bouchard
+MAT-10219,Industrial Ethernet Switch,Electronics,V-1002,Great Lakes Packaging Ltd.,US,KG,Active,2024-08-08,Sarah Tremblay
+MAT-10139,24V DC Power Supply,Electronics,V-1007,PRAIRIE PRECISION PARTS,CA,KG,Active,2024-07-30,Emily Roy
+MAT-10063,Sodium Hydroxide Solution,Chemicals,V-1007,Prairie Precision Parts,CA,PALLET,ACTIVE,2026-08-27,Marc Bouchard
+MAT-10136,Socket Head Cap Screw,Fasteners,V-1003,St. Lawrence Industrial Supply,CA,EA,Active,2026-04-24,David Chen
+MAT-10129,Proximity Sensor M12,Electronics,V-1001,Maple Leaf Metals Inc.,CA,M,Active,2025-07-20,David Chen
+MAT-10096,  Biodegradable Packing Peanuts ,Packaging,V-1012,Alberta Industrial Coatings,CA,L,Pending Review,2023-02-18,Marc Bouchard
+MAT-10233,24V DC Power Supply,Electronics,V-1010,Ontario Steel & Alloy,CA,M,Obsolete,2026-09-11,Marc Bouchard
+MAT-10071,Carbide Cutting Insert,MRO Supplies,V-1006,Atlantic Fasteners Co.,CA,Kg,Active,2025-12-26,Marc Bouchard
+MAT-10055,PNEUMATIC AIR FILTER,MRO Supplies,V-1009,Maritime Logistics & Supply,DE,KG,Active,2025-11-21,Priya Patel
+MAT-10065,Pneumatic Air Filter,MRO Supplies,V-1005,Boreal Chemical Solutions,CA,BOX,Active,2023-09-15,Liam MacDonald
+MAT-10045,Industrial Ethernet Switch,Electronics,V-1008,NORDIC AUTOMATION CANADA,,KG,ACTIVE,2022-08-13,David Chen
+MAT-10225,,Raw Materials,V-1011,Quebec Polymer Corp.,CA,L,Obsolete ,2024-01-09,Liam MacDonald
+MAT-10157,Socket Head Cap Screw,Fasteners,V-1003,St. Lawrence Industrial Supply,CA,PALLET,Inactive,2024-10-29,Sarah Tremblay
+MAT-10041,Socket Head Cap Screw,Fasteners,V-1012,alberta industrial coatings,MX,EA,Active,2026-09-15,Emily Roy
+MAT-10124,Proximity Sensor M12,Electronics,V-1001,Maple Leaf Metals Inc.,CA,,Pending Review,2026-05-07,
+MAT-10226,Corrugated Shipping Box 24x18,Packaging,V-1009,Maritime Logistics & Supply,CA,BOX,Active,2025-07-10,David Chen
+MAT-10154,Industrial Degreaser,Chemicals,V-1006,Atlantic Fasteners Co.,CA,,Inactive,2026-08-28,
+MAT-10024,Isopropyl Alcohol 99%,Chemicals,V-1005,Boreal Chemical Solutions,CA,M,Inactive,2025-05-26,David Chen
+MAT-10231,Isopropyl Alcohol 99%,Chemicals,V-1010,Ontario Steel & Alloy,CA,KG,Active,2023-04-11,Marc Bouchard
+MAT-10227,Silicone Sealant Clear,Chemicals,V-1003,St. Lawrence Industrial Supply,US,KG,Active,2024-03-04,Emily Roy
+MAT-10082,Flat Washer 1/2 in,Fasteners,V-1008,Nordic Automation Canada,99,EA,Active,2024-12-01,Marc Bouchard
+MAT-10040,Pneumatic Air Filter,MRO Supplies,V-1007,Prairie Precision Parts,Canada,BOX,Active,2024-10-10,Liam MacDonald
+MAT-10203,Epoxy Primer Coating,Chemicals,V-1011,Quebec Polymer Corp.,MX,BOX,Active,2024-10-06,David Chen
+MAT-10255,Corrosion Inhibitor Fluid,Chemicals,V-1004,Pacific Coast Electronics,CA,BOX,Active,2026-07-03,Emily Roy
+MAT-10048,  Industrial Degreaser ,Chemicals,V-1004,Pacific Coast Electronics,MX,M,Active,2026-06-23,David Chen
+MAT-10095,wood pallet 48x40,Packaging,V-1007,Prairie Precision Parts,CA,EA,Active,2025-04-23,Emily Roy
+MAT-10234,Deep Groove Ball Bearing,MRO Supplies,V-1012,Alberta Industrial Coatings,CA,KG,Pending Review,2026-08-27,David Chen
+MAT-10251,Self-Tapping Sheet Screw,Fasteners,V-1009,maritime logistics & supply,CN,M,Active,2024-11-06,Emily Roy
+MAT-10202,Proximity Sensor M12,Electronics,V-1010,Ontario Steel & Alloy,CA,PALLET,Obsolete,2024-11-11,David Chen
+MAT-10162,Deep Groove Ball Bearing,MRO Supplies,V-1001,Maple Leaf Metals Inc.,DE,BOX,Active,2025-10-13,Emily Roy
+MAT-10044,,Electronics,V-1011,Quebec Polymer Corp.,DE,BOX,Active,2022-06-01,Priya Patel
+MAT-10146,Silicone Sealant Clear,Chemicals,V-1002,Great Lakes Packaging Ltd.,CA,M,Obsolete,2026-05-03,Liam MacDonald
+MAT-10191,Epoxy Primer Coating,Chemicals,V-1005,Boreal Chemical Solutions,CA,KG,Inactive,2026-01-24,Liam MacDonald
+MAT-10212,Biodegradable Packing Peanuts,Packaging,V-1011,Quebec Polymer Corp.,CA,EA,Active,2026-08-11,
+MAT-10004,Hydraulic Hose Assembly,MRO Supplies,V-1011,Quebec Polymer Corp.,CA,PALLET,Active,2024-12-23,Marc Bouchard
+MAT-10106,PLC Control Module,Electronics,V-1011,Quebec Polymer Corp.,US,EA,pending review,2024-12-09,David Chen
+MAT-10054,Threaded Rod M12x1m,Fasteners,,,US,PALLET,Active,2024-08-10,Priya Patel
+MAT-10134,Sodium Hydroxide Solution,Chemicals,V-1003,St. Lawrence Industrial Supply,CA,BOX,Active,2026-06-26,Liam MacDonald
+MAT-10002,24V DC Power Supply,Electronics,V-1008,nordic automation canada,CA,EA,Inactive,2023-05-16,Priya Patel
+MAT-10237,Hex Bolt M10x40 Zinc,Fasteners,V-1012,Alberta Industrial Coatings,CA,PALLET,Pending Review,2023-11-08,David Chen
+MAT-10104,Threaded Rod M12x1m,Fasteners,V-1008,Nordic Automation Canada,99,L,Active,2026-07-09,Priya Patel
+MAT-10050,Isopropyl Alcohol 99%,Chemicals,V-1010,Ontario Steel & Alloy,CA,PALLET,ACTIVE,2025-02-18,Emily Roy
+MAT-10164,Deep Groove Ball Bearing,MRO Supplies,V-1002,Great Lakes Packaging Ltd.,ZZ,Pallet,Active,2026-03-10,Sarah Tremblay
+MAT-10081,Copper Busbar 10mm,Raw Materials,V-1001,Maple Leaf Metals Inc.,CA,L,Active,2025-07-19,
+MAT-10206,Steel Strapping 3/4 in,Packaging,V-1006,Atlantic Fasteners Co.,CA,,Active,2025-07-08,Emily Roy
+MAT-10035,Sodium Hydroxide Solution,Chemicals,V-1011,Quebec Polymer Corp.,CA,EA,Active,2025-11-12,Liam MacDonald
+MAT-10252,  Cold-Rolled Steel Sheet ,Raw Materials,V-1005,Boreal Chemical Solutions,CA,EA,Active,2025-05-13,Liam MacDonald
+MAT-10008,Socket Head Cap Screw,Fasteners,V-1011,Quebec Polymer Corp.,CA,KG,Active,2026-01-04,Marc Bouchard
+MAT-10172,Polypropylene Resin Pellets,Raw Materials,V-1005,Boreal Chemical Solutions,CA,KG,Inactive,2026-04-16,David Chen
+MAT-10199,Corrugated Shipping Box 24x18,Packaging,V-1001,MAPLE LEAF METALS INC.,CA,EA,Inactive,2024-11-30,Sarah Tremblay
+MAT-10257,thermal shipping labels,Packaging,V-1008,nordic automation canada,99,KG,Active,2022-03-21,Priya Patel
+MAT-10111,Steel Strapping 3/4 in,Packaging,V-1003,St. Lawrence Industrial Supply,CA,BOX,Active,2025-10-26,Marc Bouchard
+MAT-10092,Isopropyl Alcohol 99%,Chemicals,V-1002,Great Lakes Packaging Ltd.,CA,PALLET,Active,2026-08-27,David Chen
+MAT-10084,Copper Busbar 10mm,Raw Materials,V-1008,Nordic Automation Canada,CA,M,Pending Review ,2024-07-17,Priya Patel
+MAT-10130,flat washer 1/2 in,Fasteners,V-1006,Atlantic Fasteners Co.,CA,EA,Active ,2025-07-04,Priya Patel
+MAT-10053,Deep Groove Ball Bearing,MRO Supplies,V-1011,Quebec Polymer Corp.,CA,EA,Active,2026-08-02,Sarah Tremblay
+MAT-10090,  Carbide Cutting Insert ,MRO Supplies,V-1008,Nordic Automation Canada,CA,BOX,Active,2025-11-15,Liam MacDonald
+MAT-10009,Cold-Rolled Steel Sheet,Raw Materials,V-1012,Alberta Industrial Coatings,CA,EA,Pending Review,2024-11-06,Liam MacDonald
+MAT-10014,Biodegradable Packing Peanuts,Packaging,V-1004,Pacific Coast Electronics,CN,BOX,inactive,2022-10-05,
+MAT-10060,Epoxy Primer Coating,Chemicals,V-1010,Ontario Steel & Alloy,CA,kg,Active,2021-01-06,Priya Patel
+MAT-10089,ISOPROPYL ALCOHOL 99%,Chemicals,V-1010,Ontario Steel & Alloy,CA,M,Pending Review,2026-08-21,Sarah Tremblay
+MAT-10132,Synthetic Gear Oil ISO 220,MRO Supplies,V-1004,Pacific Coast Electronics,US,M,Active,2021-08-08,Liam MacDonald
+MAT-10018,COLD-ROLLED STEEL SHEET,Raw Materials,V-1011,Quebec Polymer Corp.,CA,L,Active,2024-11-11,Emily Roy
+MAT-10167,Synthetic Gear Oil ISO 220,MRO Supplies,V-1008,Nordic Automation Canada,MX,EA,Active,2026-04-24,Priya Patel
+MAT-10073,Pneumatic Air Filter,MRO Supplies,V-1001,Maple Leaf Metals Inc.,CA,EA,Active,2024-08-28,Priya Patel
+MAT-10249,DEEP GROOVE BALL BEARING,MRO Supplies,V-1007,Prairie Precision Parts,CA,PALLET,Pending Review,2024-03-25,Emily Roy
+MAT-10135,Flat Washer 1/2 in,Fasteners,,,CA,BOX,Active,2025-12-01,Emily Roy
+MAT-10250,Stainless Lock Nut M8,Fasteners,V-1003,St. Lawrence Industrial Supply,CA,L,Active,2025-08-19,Sarah Tremblay
+MAT-10229,Stainless Steel Coil 304,Raw Materials,V-1005,Boreal Chemical Solutions,,KG,Active,2025-06-19,David Chen
+MAT-10099,SILICONE SEALANT CLEAR,Chemicals,V-1010,Ontario Steel & Alloy,CA,EA,Active,2025-06-13,Marc Bouchard
+MAT-10064,Thermal Shipping Labels,Packaging,V-1008,Nordic Automation Canada,CA,EA,Active,2023-02-03,Liam MacDonald
+MAT-10244,Cold-Rolled Steel Sheet,Raw Materials,V-1002,Great Lakes Packaging Ltd.,CA,PALLET,Active,2024-01-14,Sarah Tremblay
+MAT-10055,Pneumatic Air Filter,MRO Supplies,V-1009,Maritime Logistics & Supply,DE,KG,Active,2025-11-06,Priya Patel
+MAT-10108,,Fasteners,V-1009,Maritime Logistics & Supply,CA,KG,Obsolete,2025-01-14,Sarah Tremblay
+MAT-10051,Industrial V-Belt,MRO Supplies,V-1003,St. Lawrence Industrial Supply,99,M,Active,2024-12-22,Liam MacDonald
+MAT-10065,Pneumatic Air Filter,MRO Supplies,V-1005,Boreal Chemical Solutions,CA,BOX,Active,2023-09-15,Liam MacDonald
+MAT-10175,  Terminal Block 10-Pos ,Electronics,V-1006,Atlantic Fasteners Co.,CA,EA,inactive,2026-02-12,Emily Roy
+MAT-10254,Hydraulic  Hose  Assembly,MRO Supplies,,,CA,BOX,Inactive,2025-06-18,Priya Patel
+MAT-10190,Industrial V-Belt,MRO Supplies,V-1007,Prairie Precision Parts,CA,EA,Active,2026-10-14,Liam MacDonald
+MAT-10015,Stainless Steel Coil 304,Raw Materials,V-1004,Pacific Coast Electronics,CA,EA,Active,2026-02-18,Marc Bouchard
+MAT-10208,Isopropyl Alcohol 99%,Chemicals,V-1008,Nordic Automation Canada,CA,BOX,Pending Review,2023-10-19,Sarah Tremblay
+MAT-10188,Industrial V-Belt,MRO Supplies,V-1005,Boreal Chemical Solutions,Canada,L,Active,2025-08-11,Marc Bouchard
+MAT-10170,Threaded Rod M12x1m,Fasteners,V-1006,Atlantic Fasteners Co.,DE,EA,active,2026-02-02,Marc Bouchard
+MAT-10059,Socket Head Cap Screw,Fasteners,V-1001,Maple Leaf Metals Inc.,CA,KG,Pending Review,2026-10-22,David Chen
+MAT-10049,PLC Control Module,Electronics,V-1012,Alberta Industrial Coatings,CA,PALLET,Pending Review,2022-06-27,Priya Patel
+MAT-10236,Industrial Degreaser,Chemicals,V-1010,Ontario Steel & Alloy,CA,L,Pending Review,2025-01-25,David Chen
+MAT-10253,Corrosion Inhibitor Fluid,Chemicals,V-1009,maritime logistics & supply,CA,PALLET,Active,2025-10-11,Emily Roy
+MAT-10022,Proximity Sensor M12,Electronics,V-1012,Alberta Industrial Coatings,US,M,Active,2025-07-30,Marc Bouchard
+MAT-10161,PLC Control Module,Electronics,V-1004,Pacific Coast Electronics,CA,PALLET,Inactive,2025-06-09,Sarah Tremblay
+MAT-10192,PLC CONTROL MODULE,Electronics,V-1008,Nordic Automation Canada,CA,pallet,Active,2024-09-11,David Chen
+MAT-10258,Heavy-Duty Pallet Wrap,Packaging,V-1005,Boreal Chemical Solutions,US,,Active,2025-03-12,David Chen
+MAT-10150,Hex Bolt M10x40 Zinc,Fasteners,V-1001,Maple Leaf Metals Inc.,CA,Ea,active,2026-05-28,
+MAT-10131,Polypropylene Resin Pellets,Raw Materials,V-1007,Prairie Precision Parts,CA,EA,Inactive,2025-03-06,Marc Bouchard
+MAT-10152,Aluminum Extrusion 6061,Raw Materials,V-1002,Great Lakes Packaging Ltd.,CA,M,Active ,2026-09-19,Liam MacDonald
+MAT-10100,Epoxy Primer Coating,Chemicals,V-1006,Atlantic Fasteners Co.,DE,L,Active,2026-07-28,Priya Patel
+MAT-10088,Industrial Degreaser,Chemicals,V-1005,Boreal Chemical Solutions,CA,ea,Active,2025-07-08,Marc Bouchard
+MAT-10215,Deep Groove Ball Bearing,MRO Supplies,V-1006,Atlantic Fasteners Co.,CA, KG ,Active,2026-03-04,Sarah Tremblay
+MAT-10122,Proximity Sensor M12,Electronics,V-1003,St. Lawrence Industrial Supply,CA,KG,Active,2025-11-24,Marc Bouchard
+MAT-10179,COLD-ROLLED STEEL SHEET,Raw Materials,V-1011,Quebec Polymer Corp.,CA,BOX,Active,2025-03-02,Marc Bouchard
+MAT-10021,  Heavy-Duty Pallet Wrap ,Packaging,V-1001,Maple Leaf Metals Inc.,CA,M,Active,2026-08-31,Priya Patel
+MAT-10189,Socket Head Cap Screw,Fasteners,V-1005,boreal chemical solutions,CA,PALLET,Pending Review,2025-01-09,Liam MacDonald
+MAT-10072,Hex Bolt M10x40 Zinc,Fasteners,V-1003,st. lawrence industrial supply,CN,PALLET,Active,2026-08-18,Marc Bouchard
+MAT-10107,  Threaded Rod M12x1m ,Fasteners,V-1001,Maple Leaf Metals Inc.,DE,KG,Active,2024-08-07,David Chen
+MAT-10184,FLAT WASHER 1/2 IN,Fasteners,V-1006,Atlantic Fasteners Co.,CA, M ,Active,2023-07-16,Liam MacDonald
+MAT-10103,Steel Strapping 3/4 in,Packaging,V-1009,Maritime Logistics & Supply,CA,L,Active,2026-05-29,Emily Roy
